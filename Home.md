@@ -12,4 +12,5 @@ Spacewar implementations
 | PDP-10 | III | | Ralph Gorin
 | PDP-11 (GT40) | VT-11 | | Bo Eross | SAIL
 | PDP-11 | AA11
-| PDP-15
+| PDP-15 |
+| Sun 3 |
