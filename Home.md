@@ -13,4 +13,4 @@ Spacewar implementations
 | PDP-11 (GT40) | VT-11 | | Bo Eross | SAIL
 | PDP-11 | AA11
 | PDP-15 |
-| Sun 3 |
+| Sun 3 | | | | | Daniel Seagraves
