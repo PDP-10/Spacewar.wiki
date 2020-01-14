@@ -7,6 +7,7 @@ Spacewar implementations
 | PDP-7 | Graphic-II | | Bell Labs
 | PDP-8 | ?
 | PDP-9 | Graphic-II
+| PDP-9 | ?
 | PDP-10| LDS-1
 | PDP-10 | III
 | PDP-11 (GT40) | VT-11
