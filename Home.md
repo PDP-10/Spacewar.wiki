@@ -7,7 +7,7 @@ Spacewar implementations
 | PDP-7 | Graphic-II | | | Bell Labs
 | PDP-8 | (many) | | (many)
 | PDP-9 | Graphic-II | | | | Lou Fernandez, Darthmouth College
-| PDP-9 | "unaided point-plotting" | DEC 1968 | C. LANDAU | | Bernie Cosell
+| PDP-9 | "unaided point-plotting" | DEC<nbsp>1968 | C.<nbsp>LANDAU | | Bernie Cosell
 | PDP-10| LDS-1 | | | | Paul Rubin, David Fox
 | PDP-10 | III | | Ralph Gorin
 | PDP-11 (GT40) | VT-11 | | Bo Eross | SAIL
