@@ -14,7 +14,7 @@ Spacewar implementations
 | PDP-11 (GT40) | VT-11 | | Bo&nbsp;Eross | SAIL
 | PDP-11 | AA11 | | William&nbsp;Seiler, Lawrence&nbsp;Bryant | University of South Florida | Mattis Lind
 | PDP-15 |
-| Imlac PDS-1 | 
-| Sun 3 | | | | | Daniel Seagraves
+| Imlac PDS-1 | built in
+| Sun 3 | built in | | | | Daniel Seagraves
 
 A similar list: https://www.kinephanos.ca/2015/space-odyssey-the-long-journey-of-spacewar-from-mit-to-computer-labs-around-the-world/
