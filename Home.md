@@ -11,6 +11,6 @@ Spacewar implementations
 | PDP-10| LDS-1 | | | | Paul Rubin, David Fox
 | PDP-10 | III | | Ralph Gorin
 | PDP-11 (GT40) | VT-11 | | Bo Eross | SAIL
-| PDP-11 | AA11
+| PDP-11 | AA11 | | William Seiler, Lawrence Bryant | University of South Florida | Mattis Lind
 | PDP-15 |
 | Sun 3 | | | | | Daniel Seagraves
