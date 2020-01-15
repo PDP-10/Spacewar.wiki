@@ -9,8 +9,8 @@ Spacewar implementations
 | PDP-9 | Graphic-II | | | | Lou Fernandez, Darthmouth College
 | PDP-9 | "unaided point-plotting" | DEC<nbsp>1968 | C.<nbsp>LANDAU | | Bernie Cosell
 | PDP-10| LDS-1 | | | | Paul Rubin, David Fox
-| PDP-10 | III | | Ralph Gorin
-| PDP-11 (GT40) | VT-11 | | Bo Eross | SAIL
-| PDP-11 | AA11 | | William Seiler, Lawrence Bryant | University of South Florida | Mattis Lind
+| PDP-10 | III | | Ralph<nbsp>Gorin
+| PDP-11 (GT40) | VT-11 | | Bo<nbsp>Eross | SAIL
+| PDP-11 | AA11 | | William<nbsp>Seiler, Lawrence<nbsp>Bryant | University of South Florida | Mattis Lind
 | PDP-15 |
 | Sun 3 | | | | | Daniel Seagraves
