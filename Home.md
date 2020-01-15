@@ -5,7 +5,7 @@ Spacewar implementations
 | PDP-1 | Type 30 | 1962 | Steve Russel | MIT
 | PDP-6 | Type 340 | | | MIT
 | PDP-7 | Graphic-II | | | Bell Labs
-| PDP-8 | ?
+| PDP-8 | (many) | | (many)
 | PDP-9 | Graphic-II | | | | Lou Fernandez, Darthmouth College
 | PDP-9 | "unaided point-plotting" | DEC 1968 | C. LANDAU | | Bernie Cosell
 | PDP-10| LDS-1 | | | | Paul Rubin, David Fox
