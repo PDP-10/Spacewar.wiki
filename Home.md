@@ -3,6 +3,7 @@ Spacewar implementations
 | Computer | Display | Date | Auhor | Location | Source
 | --- | --- | --- | --- | --- | ---
 | PDP-1 | Type 30 | 1962 | Steve Russel | MIT
+| PDP-6 | ? | | Steve Russel | SAIL
 | PDP-6 | Type 340 | | | MIT
 | PDP-7 | Graphic-II | | | Bell Labs
 | PDP-8 | (many) | | (many)
@@ -13,4 +14,5 @@ Spacewar implementations
 | PDP-11 (GT40) | VT-11 | | Bo&nbsp;Eross | SAIL
 | PDP-11 | AA11 | | William&nbsp;Seiler, Lawrence&nbsp;Bryant | University of South Florida | Mattis Lind
 | PDP-15 |
+| Imlac PDS-1 | 
 | Sun 3 | | | | | Daniel Seagraves
