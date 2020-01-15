@@ -16,6 +16,6 @@ Spacewar implementations
 | PDP-15 |
 | Imlac PDS-1 | built in
 | CADR | built in | | | MIT
-| Sun 3 | built in | | | | Daniel Seagraves
+| Sun 3 | built in | | Bob Bane | | Daniel Seagraves
 
 A similar list: https://www.kinephanos.ca/2015/space-odyssey-the-long-journey-of-spacewar-from-mit-to-computer-labs-around-the-world/
