@@ -12,7 +12,7 @@ Spacewar implementations
 | PDP-10| LDS-1 | | | | Paul Rubin, David Fox
 | PDP-10 | III | | Ralph&nbsp;Gorin
 | PDP-11 (GT40) | VT-11 | | Bo&nbsp;Eross | SAIL
-| PDP-11 (GT40) | VT-11 | | Billmers&nbsp;&amp;&nbsp;Waters | MIT AI lab (robotics)
+| PDP-11 (GT40) | VT-11 | | Billmers&nbsp;&amp;&nbsp;Waters | MIT AI lab (robotics) | MIT, Berthold Horn
 | PDP-11 | AA11 | | William&nbsp;Seiler, Lawrence&nbsp;Bryant | University of South Florida | Mattis Lind
 | PDP-15 |
 | Imlac PDS-1 | built in
